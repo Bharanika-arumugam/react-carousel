@@ -3,7 +3,6 @@ import "./App.css";
 
 function App() {
 
-  // List of images
   const images = [
     "https://picsum.photos/id/1015/800/400",
     "https://picsum.photos/id/1016/800/400",
