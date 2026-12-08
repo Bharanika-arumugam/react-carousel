@@ -1,4 +1,4 @@
-# 🎠 Experiment 05 – Image Carousel in React Using Hooks
+# # Experiment 05 – Image Carousel in React Using Hooks
 **Name:** BHARANIKA A S<br>
 **Register Number:** 212224040048<br>
 
